@@ -122,7 +122,7 @@ public class MetadataInjectionModelTest {
     transCopy.setDrawn();
     job.getJobMeta().addJobEntry( transCopy );
     trans.setParentJob( job );
-    trans.setFileName( getClass().getResource( "/53 Metadata Inject.ktr" ).getPath() );
+    trans.setFileName( getClass().getResource( "/53 Metadata Inject.ktr" ).toExternalForm() );
 
     JobHopMeta hop = new JobHopMeta( startCopy, transCopy );
     job.getJobMeta().addJobHop( hop );
