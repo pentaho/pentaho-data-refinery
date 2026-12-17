@@ -70,7 +70,9 @@ import static org.pentaho.platform.util.StringUtil.isEmpty;
 
 @org.pentaho.di.core.annotations.JobEntry( id = JobEntryBuildModel.PLUGIN_ID,
     categoryDescription = "JobCategory.Category.Modeling", i18nPackageName = "org.pentaho.di.job.entries.build",
-    documentationUrl = "Work_with_data/Use_the_Build_Model_job_entry_for_SDR", image = "model_entry.svg",
+    documentationUrl = "extracting-data-into-pdi/work-with-the-streamlined-data-refinery/" +
+        "use-the-streamlined-data-refinery/building-blocks-for-the-sdr/use-the-build-model-job-entry-for-sdr",
+    image = "model_entry.svg",
     name = "BuildModelJob.Name", description = "BuildModelJob.Description" )
 public class JobEntryBuildModel extends JobEntryBase implements JobEntryInterface, Cloneable {
 
