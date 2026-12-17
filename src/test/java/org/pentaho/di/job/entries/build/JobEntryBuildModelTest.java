@@ -158,7 +158,7 @@ public class JobEntryBuildModelTest {
     transCopy.setDrawn();
     job.getJobMeta().addJobEntry( transCopy );
     trans.setParentJob( job );
-    trans.setFileName( getClass().getResource( "/Sales Data Load.ktr" ).getPath() );
+    trans.setFileName( getClass().getResource( "/Sales Data Load.ktr" ).toExternalForm() );
 
     JobHopMeta hop = new JobHopMeta( startCopy, transCopy );
     job.getJobMeta().addJobHop( hop );
