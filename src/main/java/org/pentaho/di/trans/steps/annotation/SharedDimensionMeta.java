@@ -33,7 +33,8 @@ import java.util.List;
 @Step( id = "CreateSharedDimensions", image = "SharedDimensions.svg",
     i18nPackageName = "org.pentaho.di.trans.steps.annotation", name = "SharedDimension.TransName",
     description = "SharedDimension.TransDescription",
-    documentationUrl = "pdia-data-integration/extracting-data-into-pdi/work-with-the-streamlined-data-refinery/" +
+    documentationUrl = "pdia-data-integration/10.2-data-integration/" +
+            "advanced-topics-pentaho-data-integration-overview/work-with-the-streamlined-data-refinery/" +
             "use-the-streamlined-data-refinery/building-blocks-for-the-sdr/using-the-shared-dimension-step-for-sdr",
     categoryDescription = "i18n:org.pentaho.di.trans.step:BaseStep.Category.Flow" )
 public class SharedDimensionMeta extends BaseAnnotationMeta {
